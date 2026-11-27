@@ -1,0 +1,13 @@
+normalization,statistic,comparison,count,source_count,proportion
+raw,unique_translation_count,1,20,150,0.13333333333333333
+raw,unique_translation_count,2,57,150,0.38
+raw,unique_translation_count,3,73,150,0.4866666666666667
+raw,pairwise_exact_match,0.1 vs 0.7,39,150,0.26
+raw,pairwise_exact_match,0.1 vs 1.2,21,150,0.14
+raw,pairwise_exact_match,0.7 vs 1.2,57,150,0.38
+nfc_whitespace,unique_translation_count,1,20,150,0.13333333333333333
+nfc_whitespace,unique_translation_count,2,57,150,0.38
+nfc_whitespace,unique_translation_count,3,73,150,0.4866666666666667
+nfc_whitespace,pairwise_exact_match,0.1 vs 0.7,39,150,0.26
+nfc_whitespace,pairwise_exact_match,0.1 vs 1.2,21,150,0.14
+nfc_whitespace,pairwise_exact_match,0.7 vs 1.2,57,150,0.38

@@ -1,0 +1,19 @@
+{
+  "candidate_count": 23,
+  "completed_human_reviews": 7,
+  "confirmed_disagreements": 5,
+  "non_confirmed_disagreements": 2,
+  "uncertain_disagreements": 0,
+  "pending_candidates": 16,
+  "mean_adequacy": 3.142857142857143,
+  "mean_fluency": 3.857142857142857,
+  "required_five_disagreements": "satisfied",
+  "limitations": [
+    "Purposive candidate selection",
+    "Single human evaluator",
+    "Non-blind evaluation: automatic metric scores were visible",
+    "Small qualitative sample",
+    "Human ratings and automatic metrics measure different properties",
+    "Results cannot be generalized to the entire test corpus"
+  ]
+}

@@ -1,0 +1,52 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.cache/
+*.tmp
+*.temp
+*.swp
+*~
+.env
+.env.*
+
+# Local tools, credentials and model weights are not submission artifacts.
+.ollama/
+.aws/
+.ssh/
+.codex/
+.agents/
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+service-account*.json
+*.gguf
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+
+# Rebuildable report inspection images and native helper executables.
+report/rendered/
+report/pdf_check
+
+# Separately audited publication staging; never add the whole research archive.
+/release/
+
+# Public-copy guardrails: locally reconstructed/reproduced evidence stays private.
+/data/*.csv
+/data/preparation_error.json
+/results/**/raw_responses.jsonl
+/results/**/translations.*
+/results/**/results.jsonl
+/results/**/results.csv
+/results/**/measurements.jsonl
+/results/**/sentence_metrics.*
+/results/**/human_review*
+/results/**/transcript.txt
+/results/demo/
+/src/error_candidate_notes.json
+/report.pdf
+/report/

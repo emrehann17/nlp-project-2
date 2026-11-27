@@ -1,0 +1,70 @@
+{
+  "scope": "Publication copies only; originals and historical manifests unchanged",
+  "entries": [
+    {
+      "path": ".gitignore",
+      "source": ".gitignore",
+      "operation": "public-only exclusion additions",
+      "review": "Prevent accidental addition of locally reconstructed text",
+      "source_sha256": "c0b9d14b1e983498da64f1845184056624138484521cdf596c1dc969b3f68945",
+      "publication_sha256": "6565bdcedd32f466924099ca69290fca15680d13dffd9e4a02df0c8a63acfcc4"
+    },
+    {
+      "path": "results/seed/summary.json",
+      "source": "results/defense/seed/20261127T100815_122473Z_920b53c3/analysis.json",
+      "operation": "field allowlist projection",
+      "review": "Omit per-source diversity records; retain aggregate scores and match rates",
+      "source_sha256": "46b6b494cc4db8c4dc8ea47d882991c4edb215337a35b13bfb1ab84b99d400a8",
+      "publication_sha256": "b9e4f8a08f4689c10da864fa6287c795608dca3bfcc21ac695cb0532d1ce2766"
+    },
+    {
+      "path": "results/ablation/summary.json",
+      "source": "results/defense/ablation/20261127T100854_992059Z_4ce49ce3/analysis.json",
+      "operation": "field allowlist projection",
+      "review": "Remove text-bearing pairs, source/reference/output strings and individual scores",
+      "source_sha256": "40bc1d551b8c75bf6db06494f052b807582119447514cea017bf04d678ea154e",
+      "publication_sha256": "fa597066e8599453c5422f8907503f66445bc5869790876040c832c4299f3eab"
+    },
+    {
+      "path": "results/human/summary.json",
+      "source": "results/main/20261126T114412_767767Z_736f0c9c/analysis/human_review_summary.json",
+      "operation": "field allowlist projection",
+      "review": "Keep aggregate counts/means/limitations; omit individual decisions, examples and comments",
+      "source_sha256": "7cfeab93c93417144586d5e69bb2063a4c2d46c923a04b589bb104ed51cd490d",
+      "publication_sha256": "f278cd7a786671adfa497463de38a2d8cf14e0dcfd5177a750e01ac2949743a2"
+    },
+    {
+      "path": "src/live_demo.py",
+      "source": "src/live_demo.py",
+      "operation": "public-only print-literal redaction",
+      "review": "Three explanatory quotations of held reference/output fragments removed; algorithm and requests unchanged",
+      "source_sha256": "4af67d1f0b5cc94d80a4c3f264672426bbc048ba967b2aeae2cefd351c1b858c",
+      "publication_sha256": "1b73bc3990b7955934015bc9c2f4ed7a5f1eae843e36a64c8c35fa025def1d73",
+      "line_numbers": [
+        160,
+        162,
+        164
+      ]
+    },
+    {
+      "path": "README.md",
+      "source": "docs/public_templates/README.md",
+      "operation": "reviewed publication documentation/tool",
+      "review": "New English documentation; no held example text",
+      "source_sha256": "44344fb24e6f9415b9b02d43ce90763b9e3a89ba819309105a79d0727e9115f4",
+      "publication_sha256": "0f30f0d2c906730843450f5e97c032a877d11f0613f26d3696bebabcbd115e21"
+    }
+  ],
+  "withheld_files": [
+    "src/error_candidate_notes.json",
+    "tests/test_defense.py",
+    "tests/test_human_evaluation.py",
+    "data/dev_20.csv",
+    "data/test_150.csv",
+    "report.pdf",
+    "report/manuscript.json",
+    "report/metadata.json",
+    "raw outputs, measurements, human comments, sentence evidence, demo transcripts, historical text snapshots"
+  ],
+  "note": "The manifest lists copied-source hashes and distinct publication hashes. It is not a rights clearance."
+}

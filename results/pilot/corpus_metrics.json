@@ -1,0 +1,37 @@
+{
+  "corpus_metrics": [
+    {
+      "temperature": 0.1,
+      "sample_count": 10,
+      "success_count": 10,
+      "failure_count": 0,
+      "bleu": 8.92169007952923,
+      "meteor_raw": 0.37018180093741165,
+      "meteor": 37.018180093741165,
+      "chrf": 37.18082198782777
+    },
+    {
+      "temperature": 0.7,
+      "sample_count": 10,
+      "success_count": 10,
+      "failure_count": 0,
+      "bleu": 9.73739022280807,
+      "meteor_raw": 0.3838323324502243,
+      "meteor": 38.38323324502243,
+      "chrf": 40.433834807020986
+    },
+    {
+      "temperature": 1.2,
+      "sample_count": 10,
+      "success_count": 10,
+      "failure_count": 0,
+      "bleu": 7.768392316523576,
+      "meteor_raw": 0.3861690885916412,
+      "meteor": 38.61690885916412,
+      "chrf": 42.18731018634404
+    }
+  ],
+  "original_inference_failure_count": 0,
+  "invalid_hypothesis_count": 0,
+  "invalid_hypotheses": []
+}

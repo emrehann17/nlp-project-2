@@ -1,0 +1,622 @@
+{
+  "schema": 1,
+  "status": "Unpublished candidate; student review required",
+  "copy_policy": "Explicit path and field allowlists; never copy the whole research archive",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 916,
+      "sha256": "6565bdcedd32f466924099ca69290fca15680d13dffd9e4a02df0c8a63acfcc4",
+      "source": ".gitignore",
+      "operation": "public-only exclusion additions",
+      "review": "Prevent accidental addition of locally reconstructed text",
+      "source_sha256": "c0b9d14b1e983498da64f1845184056624138484521cdf596c1dc969b3f68945"
+    },
+    {
+      "path": "README.md",
+      "bytes": 13975,
+      "sha256": "0f30f0d2c906730843450f5e97c032a877d11f0613f26d3696bebabcbd115e21",
+      "source": "docs/public_templates/README.md",
+      "operation": "reviewed publication documentation/tool",
+      "review": "New English documentation; no held example text",
+      "source_sha256": "44344fb24e6f9415b9b02d43ce90763b9e3a89ba819309105a79d0727e9115f4"
+    },
+    {
+      "path": "data/dataset_metadata.json",
+      "bytes": 4314,
+      "sha256": "5c08b909de53aead3412fdbb63624d6b17a5292a8c765e0d1e911971e9140323",
+      "source": "data/dataset_metadata.json",
+      "operation": "exact copy",
+      "review": "All keys reviewed: revision, filters, hashes and indices only; no sentences or personal paths",
+      "source_sha256": "5c08b909de53aead3412fdbb63624d6b17a5292a8c765e0d1e911971e9140323"
+    },
+    {
+      "path": "docs/cli_revision_manifest.json",
+      "bytes": 2462,
+      "sha256": "bc9bdf7e2a2ff3ab63437af3afe1d035cd8afd95a6b5dd307108a4da4ab3eef2",
+      "source": "docs/cli_revision_manifest.json",
+      "operation": "exact copy",
+      "review": "Content reviewed; no held example or identity text",
+      "source_sha256": "bc9bdf7e2a2ff3ab63437af3afe1d035cd8afd95a6b5dd307108a4da4ab3eef2"
+    },
+    {
+      "path": "docs/live_demo_readiness.md",
+      "bytes": 3183,
+      "sha256": "8843ec8ec5fbdcb7b99e043507f86bff444b8c2e7589b9c680403f0687208ecb",
+      "source": "docs/public_templates/docs/live_demo_readiness.md",
+      "operation": "reviewed publication documentation/tool",
+      "review": "New English documentation; no held example text",
+      "source_sha256": "8843ec8ec5fbdcb7b99e043507f86bff444b8c2e7589b9c680403f0687208ecb"
+    },
+    {
+      "path": "docs/redaction_manifest.json",
+      "bytes": 3366,
+      "sha256": "342d45420f0370e8abcffe637048a36138a92a3bcc5a0afed830b3133b22489b",
+      "source": null,
+      "operation": "generated redaction record",
+      "review": "Content reviewed for this allowlist",
+      "source_sha256": null
+    },
+    {
+      "path": "docs/references.json",
+      "bytes": 1741,
+      "sha256": "7fdcb8890982eb5c51aa25465271ed5662f5959aed785bae52893043311a2410",
+      "source": "report/references.json",
+      "operation": "exact copy",
+      "review": "Content reviewed; no held example or identity text",
+      "source_sha256": "7fdcb8890982eb5c51aa25465271ed5662f5959aed785bae52893043311a2410"
+    },
+    {
+      "path": "docs/test_availability.md",
+      "bytes": 3684,
+      "sha256": "5dab298fdb5c4abff12dd5b5661ffffd337182795025b01b63522c96c03fad1b",
+      "source": null,
+      "operation": "generated dependency inventory",
+      "review": "Content reviewed for this allowlist",
+      "source_sha256": null
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 170,
+      "sha256": "cc3dddc2beca9094a709284bed0d2f15e0b563c42098372a43aaa26c036a41b2",
+      "source": "requirements.txt",
+      "operation": "exact copy",
+      "review": "Content reviewed; no held example or identity text",
+      "source_sha256": "cc3dddc2beca9094a709284bed0d2f15e0b563c42098372a43aaa26c036a41b2"
+    },
+    {
+      "path": "results/ablation/summary.json",
+      "bytes": 472,
+      "sha256": "fa597066e8599453c5422f8907503f66445bc5869790876040c832c4299f3eab",
+      "source": "results/defense/ablation/20261127T100854_992059Z_4ce49ce3/analysis.json",
+      "operation": "field allowlist projection",
+      "review": "Remove text-bearing pairs, source/reference/output strings and individual scores",
+      "source_sha256": "40bc1d551b8c75bf6db06494f052b807582119447514cea017bf04d678ea154e"
+    },
+    {
+      "path": "results/figures/individual_metric_trends.pdf",
+      "bytes": 18297,
+      "sha256": "52ec5b8918ea5149928e8d48afa340fe0929e84602f323c6d135c7d8f5301134",
+      "source": "results/main/20261126T114412_767767Z_736f0c9c/figures/individual_metric_trends.pdf",
+      "operation": "exact copy",
+      "review": "Original numerical plot; unchanged bytes; embedded text/metadata inspected separately",
+      "source_sha256": "52ec5b8918ea5149928e8d48afa340fe0929e84602f323c6d135c7d8f5301134"
+    },
+    {
+      "path": "results/figures/individual_metric_trends.png",
+      "bytes": 175240,
+      "sha256": "77da03dfd6f014a770167e3f715818b6cbb80105979d9e921cd8a2f5894dad86",
+      "source": "results/main/20261126T114412_767767Z_736f0c9c/figures/individual_metric_trends.png",
+      "operation": "exact copy",
+      "review": "Original numerical plot; unchanged bytes; embedded text/metadata inspected separately",
+      "source_sha256": "77da03dfd6f014a770167e3f715818b6cbb80105979d9e921cd8a2f5894dad86"
+    },
+    {
+      "path": "results/figures/inference_performance.pdf",
+      "bytes": 18521,
+      "sha256": "e73a9bccf0aaa01326c1370692a81a7023cc30971c0287185b0c80d316a5d3f9",
+      "source": "results/main/20261126T114412_767767Z_736f0c9c/figures/inference_performance.pdf",
+      "operation": "exact copy",
+      "review": "Original numerical plot; unchanged bytes; embedded text/metadata inspected separately",
+      "source_sha256": "e73a9bccf0aaa01326c1370692a81a7023cc30971c0287185b0c80d316a5d3f9"
+    },
+    {
+      "path": "results/figures/inference_performance.png",
+      "bytes": 179941,
+      "sha256": "4fe07ea42e5e444eff75394009070fba9468eb5881606ff0114437a2d14be5c5",
+      "source": "results/main/20261126T114412_767767Z_736f0c9c/figures/inference_performance.png",
+      "operation": "exact copy",
+      "review": "Original numerical plot; unchanged bytes; embedded text/metadata inspected separately",
+      "source_sha256": "4fe07ea42e5e444eff75394009070fba9468eb5881606ff0114437a2d14be5c5"
+    },
+    {
+      "path": "results/figures/metric_correlations.pdf",
+      "bytes": 35173,
+      "sha256": "ac48c7de3889b0f709ad40eeb2a9c57dddb8a5f30a71ad02653a9f375a2cf768",
+      "source": "results/main/20261126T114412_767767Z_736f0c9c/figures/metric_correlations.pdf",
+      "operation": "exact copy",
+      "review": "Original numerical plot; unchanged bytes; embedded text/metadata inspected separately",
+      "source_sha256": "ac48c7de3889b0f709ad40eeb2a9c57dddb8a5f30a71ad02653a9f375a2cf768"
+    },
+    {
+      "path": "results/figures/metric_correlations.png",
+      "bytes": 321554,
+      "sha256": "7f38f864db9ba34936961e455d27efcdd0fdd7a674ee8eb99c7d38f3137e719d",
+      "source": "results/main/20261126T114412_767767Z_736f0c9c/figures/metric_correlations.png",
+      "operation": "exact copy",
+      "review": "Original numerical plot; unchanged bytes; embedded text/metadata inspected separately",
+      "source_sha256": "7f38f864db9ba34936961e455d27efcdd0fdd7a674ee8eb99c7d38f3137e719d"
+    },
+    {
+      "path": "results/figures/output_diversity.pdf",
+      "bytes": 17849,
+      "sha256": "5e85d5ad9a94bdbdb6443abcca925ef6dd742c07e1b126c5160d83bb1c31ae2a",
+      "source": "results/main/20261126T114412_767767Z_736f0c9c/figures/output_diversity.pdf",
+      "operation": "exact copy",
+      "review": "Original numerical plot; unchanged bytes; embedded text/metadata inspected separately",
+      "source_sha256": "5e85d5ad9a94bdbdb6443abcca925ef6dd742c07e1b126c5160d83bb1c31ae2a"
+    },
+    {
+      "path": "results/figures/output_diversity.png",
+      "bytes": 191356,
+      "sha256": "b536d97116e3577aa287b70100f8459a2e55a7a795f34a8f517ee41a5459b2d4",
+      "source": "results/main/20261126T114412_767767Z_736f0c9c/figures/output_diversity.png",
+      "operation": "exact copy",
+      "review": "Original numerical plot; unchanged bytes; embedded text/metadata inspected separately",
+      "source_sha256": "b536d97116e3577aa287b70100f8459a2e55a7a795f34a8f517ee41a5459b2d4"
+    },
+    {
+      "path": "results/figures/pilot_main_comparison.pdf",
+      "bytes": 24606,
+      "sha256": "b6a5443b7739905946bb04c4a3c6ff9c69b98b75754790ee24e5a97a4806b628",
+      "source": "results/main/20261126T114412_767767Z_736f0c9c/figures/pilot_main_comparison.pdf",
+      "operation": "exact copy",
+      "review": "Original numerical plot; unchanged bytes; embedded text/metadata inspected separately",
+      "source_sha256": "b6a5443b7739905946bb04c4a3c6ff9c69b98b75754790ee24e5a97a4806b628"
+    },
+    {
+      "path": "results/figures/pilot_main_comparison.png",
+      "bytes": 155096,
+      "sha256": "4b49624450cf09be85871b411b18463b60a30d67e6b8b1886c56d8d536cd20c8",
+      "source": "results/main/20261126T114412_767767Z_736f0c9c/figures/pilot_main_comparison.png",
+      "operation": "exact copy",
+      "review": "Original numerical plot; unchanged bytes; embedded text/metadata inspected separately",
+      "source_sha256": "4b49624450cf09be85871b411b18463b60a30d67e6b8b1886c56d8d536cd20c8"
+    },
+    {
+      "path": "results/figures/sentence_score_distributions.pdf",
+      "bytes": 25218,
+      "sha256": "3791b874841cb0d459d4561a218e19660745a23f743fca273169d7bb1f4ecbd1",
+      "source": "results/main/20261126T114412_767767Z_736f0c9c/figures/sentence_score_distributions.pdf",
+      "operation": "exact copy",
+      "review": "Original numerical plot; unchanged bytes; embedded text/metadata inspected separately",
+      "source_sha256": "3791b874841cb0d459d4561a218e19660745a23f743fca273169d7bb1f4ecbd1"
+    },
+    {
+      "path": "results/figures/sentence_score_distributions.png",
+      "bytes": 129430,
+      "sha256": "4721e64f7f4220fc3d16e0063c8563cace0acdc62e613da510adb455a237bd32",
+      "source": "results/main/20261126T114412_767767Z_736f0c9c/figures/sentence_score_distributions.png",
+      "operation": "exact copy",
+      "review": "Original numerical plot; unchanged bytes; embedded text/metadata inspected separately",
+      "source_sha256": "4721e64f7f4220fc3d16e0063c8563cace0acdc62e613da510adb455a237bd32"
+    },
+    {
+      "path": "results/figures/temperature_metrics.pdf",
+      "bytes": 22934,
+      "sha256": "3c69e542d18a81a8322896da0b6c8dc3a598558b223dfcdb275d0e4c4c7fcdee",
+      "source": "results/main/20261126T114412_767767Z_736f0c9c/figures/temperature_metrics.pdf",
+      "operation": "exact copy",
+      "review": "Original numerical plot; unchanged bytes; embedded text/metadata inspected separately",
+      "source_sha256": "3c69e542d18a81a8322896da0b6c8dc3a598558b223dfcdb275d0e4c4c7fcdee"
+    },
+    {
+      "path": "results/figures/temperature_metrics.png",
+      "bytes": 114093,
+      "sha256": "22cc75354c752494169c567d12a8a973ff0a77f4a3aa5f52f2a81b5d1c037dba",
+      "source": "results/main/20261126T114412_767767Z_736f0c9c/figures/temperature_metrics.png",
+      "operation": "exact copy",
+      "review": "Original numerical plot; unchanged bytes; embedded text/metadata inspected separately",
+      "source_sha256": "22cc75354c752494169c567d12a8a973ff0a77f4a3aa5f52f2a81b5d1c037dba"
+    },
+    {
+      "path": "results/human/summary.json",
+      "bytes": 632,
+      "sha256": "f278cd7a786671adfa497463de38a2d8cf14e0dcfd5177a750e01ac2949743a2",
+      "source": "results/main/20261126T114412_767767Z_736f0c9c/analysis/human_review_summary.json",
+      "operation": "field allowlist projection",
+      "review": "Keep aggregate counts/means/limitations; omit individual decisions, examples and comments",
+      "source_sha256": "7cfeab93c93417144586d5e69bb2063a4c2d46c923a04b589bb104ed51cd490d"
+    },
+    {
+      "path": "results/main/bootstrap_results.csv",
+      "bytes": 1632,
+      "sha256": "f56f4d6711b777be3db4f9a045489e44ced1cd745b0e7bf805dec4c55c535360",
+      "source": "results/main/20261126T114412_767767Z_736f0c9c/analysis/bootstrap_results.csv",
+      "operation": "exact copy",
+      "review": "Aggregate numerics, settings and hashes; invalid-hypothesis lists are empty; warm-up instruction is project-authored",
+      "source_sha256": "f56f4d6711b777be3db4f9a045489e44ced1cd745b0e7bf805dec4c55c535360"
+    },
+    {
+      "path": "results/main/bootstrap_settings.json",
+      "bytes": 2549,
+      "sha256": "58b155f8358cb6313e5b7b998c7deb9b919f9044190945be8e62bacb94026773",
+      "source": "results/main/20261126T114412_767767Z_736f0c9c/analysis/bootstrap_settings.json",
+      "operation": "exact copy",
+      "review": "Aggregate numerics, settings and hashes; invalid-hypothesis lists are empty; warm-up instruction is project-authored",
+      "source_sha256": "58b155f8358cb6313e5b7b998c7deb9b919f9044190945be8e62bacb94026773"
+    },
+    {
+      "path": "results/main/corpus_metrics.csv",
+      "bytes": 1130,
+      "sha256": "6fb2e379afb5bc1caf775c752639f93dc65518baa22c2e7b7d8e107f22721233",
+      "source": "results/main/20261126T114412_767767Z_736f0c9c/evaluation/corpus_metrics.csv",
+      "operation": "exact copy",
+      "review": "Aggregate numerics, settings and hashes; invalid-hypothesis lists are empty; warm-up instruction is project-authored",
+      "source_sha256": "6fb2e379afb5bc1caf775c752639f93dc65518baa22c2e7b7d8e107f22721233"
+    },
+    {
+      "path": "results/main/corpus_metrics.json",
+      "bytes": 6186,
+      "sha256": "7513267049b748b18ef84fb52724724b00fbf9c059c47401ad4c208ed00649cb",
+      "source": "results/main/20261126T114412_767767Z_736f0c9c/evaluation/corpus_metrics.json",
+      "operation": "exact copy",
+      "review": "Aggregate numerics, settings and hashes; invalid-hypothesis lists are empty; warm-up instruction is project-authored",
+      "source_sha256": "7513267049b748b18ef84fb52724724b00fbf9c059c47401ad4c208ed00649cb"
+    },
+    {
+      "path": "results/main/metric_correlations.csv",
+      "bytes": 903,
+      "sha256": "00e0de906937c33478e0d3aef914484846d6cebc0a76ba6f527ac4d326d5541a",
+      "source": "results/main/20261126T114412_767767Z_736f0c9c/analysis/metric_correlations.csv",
+      "operation": "exact copy",
+      "review": "Aggregate numerics, settings and hashes; invalid-hypothesis lists are empty; warm-up instruction is project-authored",
+      "source_sha256": "00e0de906937c33478e0d3aef914484846d6cebc0a76ba6f527ac4d326d5541a"
+    },
+    {
+      "path": "results/main/metric_settings.json",
+      "bytes": 7792,
+      "sha256": "81f8121fa62e7baf70b7688f06650da02b99ac5e7d12037eecf13eecf947a8a8",
+      "source": "results/main/20261126T114412_767767Z_736f0c9c/evaluation/metric_settings.json",
+      "operation": "exact copy",
+      "review": "Aggregate numerics, settings and hashes; invalid-hypothesis lists are empty; warm-up instruction is project-authored",
+      "source_sha256": "81f8121fa62e7baf70b7688f06650da02b99ac5e7d12037eecf13eecf947a8a8"
+    },
+    {
+      "path": "results/main/output_diversity.csv",
+      "bytes": 735,
+      "sha256": "e276c748b0531e20052034f2e0783fa8b0c5f185b53fe210e9d41d7c2f33aabc",
+      "source": "results/main/20261126T114412_767767Z_736f0c9c/analysis/output_diversity.csv",
+      "operation": "exact copy",
+      "review": "Aggregate numerics, settings and hashes; invalid-hypothesis lists are empty; warm-up instruction is project-authored",
+      "source_sha256": "e276c748b0531e20052034f2e0783fa8b0c5f185b53fe210e9d41d7c2f33aabc"
+    },
+    {
+      "path": "results/main/run_config.json",
+      "bytes": 4726,
+      "sha256": "fbbd573111097226ce05cefa466ecf88ef9a885200abfb88d0e418d1cc225a03",
+      "source": "results/main/20261126T114412_767767Z_736f0c9c/run_config.json",
+      "operation": "exact copy",
+      "review": "Aggregate numerics, settings and hashes; invalid-hypothesis lists are empty; warm-up instruction is project-authored",
+      "source_sha256": "fbbd573111097226ce05cefa466ecf88ef9a885200abfb88d0e418d1cc225a03"
+    },
+    {
+      "path": "results/pilot/corpus_metrics.csv",
+      "bytes": 337,
+      "sha256": "a1c05230bfbf1f772b3a02ce5e8e9fdefda8e08ac0170bd034b4be75d11a4ef0",
+      "source": "results/pilot/20261126T112108_715958Z/evaluation/corpus_metrics.csv",
+      "operation": "exact copy",
+      "review": "Content reviewed; no held example or identity text",
+      "source_sha256": "a1c05230bfbf1f772b3a02ce5e8e9fdefda8e08ac0170bd034b4be75d11a4ef0"
+    },
+    {
+      "path": "results/pilot/corpus_metrics.json",
+      "bytes": 906,
+      "sha256": "7a93fd86e2096b7844289f5ad4244131f5bc9549201207d5e418385abe6def57",
+      "source": "results/pilot/20261126T112108_715958Z/evaluation/corpus_metrics.json",
+      "operation": "exact copy",
+      "review": "Content reviewed; no held example or identity text",
+      "source_sha256": "7a93fd86e2096b7844289f5ad4244131f5bc9549201207d5e418385abe6def57"
+    },
+    {
+      "path": "results/seed/summary.json",
+      "bytes": 4713,
+      "sha256": "b9e4f8a08f4689c10da864fa6287c795608dca3bfcc21ac695cb0532d1ce2766",
+      "source": "results/defense/seed/20261127T100815_122473Z_920b53c3/analysis.json",
+      "operation": "field allowlist projection",
+      "review": "Omit per-source diversity records; retain aggregate scores and match rates",
+      "source_sha256": "46b6b494cc4db8c4dc8ea47d882991c4edb215337a35b13bfb1ab84b99d400a8"
+    },
+    {
+      "path": "src/__init__.py",
+      "bytes": 63,
+      "sha256": "436de3fd122cf7ffe645326d319905fa51c3851b00aa48debe1acf31a9a0330b",
+      "source": "src/__init__.py",
+      "operation": "exact copy",
+      "review": "Reviewed code and literals; generic instructions/fixtures only",
+      "source_sha256": "436de3fd122cf7ffe645326d319905fa51c3851b00aa48debe1acf31a9a0330b"
+    },
+    {
+      "path": "src/ablation_experiment.py",
+      "bytes": 6138,
+      "sha256": "95d468d3540373706adf4904febb6dd6830d730f6d068678f7cd4d2fe959ea73",
+      "source": "src/ablation_experiment.py",
+      "operation": "exact copy",
+      "review": "Reviewed code and literals; generic instructions/fixtures only",
+      "source_sha256": "95d468d3540373706adf4904febb6dd6830d730f6d068678f7cd4d2fe959ea73"
+    },
+    {
+      "path": "src/analyze_results.py",
+      "bytes": 28103,
+      "sha256": "ca21de18be2926fc006e6a5c7de51ecaa46e817ccf6972429d6200d7959ef8e3",
+      "source": "src/analyze_results.py",
+      "operation": "exact copy",
+      "review": "Reviewed code and literals; generic instructions/fixtures only",
+      "source_sha256": "ca21de18be2926fc006e6a5c7de51ecaa46e817ccf6972429d6200d7959ef8e3"
+    },
+    {
+      "path": "src/config.py",
+      "bytes": 2041,
+      "sha256": "3baf108236595fd606e3107a63492b7d5d6e75c797e875622208f3491f2916ec",
+      "source": "src/config.py",
+      "operation": "exact copy",
+      "review": "Reviewed code and literals; generic instructions/fixtures only",
+      "source_sha256": "3baf108236595fd606e3107a63492b7d5d6e75c797e875622208f3491f2916ec"
+    },
+    {
+      "path": "src/defense_common.py",
+      "bytes": 6590,
+      "sha256": "65091458cd2b1172b541fff4dc55aea2f2aa7fb348769232c3bc47f31759b1fe",
+      "source": "src/defense_common.py",
+      "operation": "exact copy",
+      "review": "Reviewed code and literals; generic instructions/fixtures only",
+      "source_sha256": "65091458cd2b1172b541fff4dc55aea2f2aa7fb348769232c3bc47f31759b1fe"
+    },
+    {
+      "path": "src/evaluate_metrics.py",
+      "bytes": 21773,
+      "sha256": "6c56bab139c8190b94eee00c268c13f78b6248f01aa51800ae173d8841c967d4",
+      "source": "src/evaluate_metrics.py",
+      "operation": "exact copy",
+      "review": "Reviewed code and literals; generic instructions/fixtures only",
+      "source_sha256": "6c56bab139c8190b94eee00c268c13f78b6248f01aa51800ae173d8841c967d4"
+    },
+    {
+      "path": "src/generate_figures.py",
+      "bytes": 12014,
+      "sha256": "bda92ea2613e83ad0c636ee1bcbe30b7013429f353f87a804dbab05865e5a01f",
+      "source": "src/generate_figures.py",
+      "operation": "exact copy",
+      "review": "Reviewed code and literals; generic instructions/fixtures only",
+      "source_sha256": "bda92ea2613e83ad0c636ee1bcbe30b7013429f353f87a804dbab05865e5a01f"
+    },
+    {
+      "path": "src/human_evaluation.py",
+      "bytes": 9736,
+      "sha256": "5c361b072e58b249ac9e05274893bfe190561c945c053399ab391e85cabc1508",
+      "source": "src/human_evaluation.py",
+      "operation": "exact copy",
+      "review": "Reviewed code and literals; generic instructions/fixtures only",
+      "source_sha256": "5c361b072e58b249ac9e05274893bfe190561c945c053399ab391e85cabc1508"
+    },
+    {
+      "path": "src/live_demo.py",
+      "bytes": 14933,
+      "sha256": "1b73bc3990b7955934015bc9c2f4ed7a5f1eae843e36a64c8c35fa025def1d73",
+      "source": "src/live_demo.py",
+      "operation": "public-only print-literal redaction",
+      "review": "Three explanatory quotations of held reference/output fragments removed; algorithm and requests unchanged",
+      "source_sha256": "4af67d1f0b5cc94d80a4c3f264672426bbc048ba967b2aeae2cefd351c1b858c"
+    },
+    {
+      "path": "src/metrics.py",
+      "bytes": 6545,
+      "sha256": "49c9d054bc7bbc4a71849e64cc1a57e3c4196e75e00fd75af377f53b251e6542",
+      "source": "src/metrics.py",
+      "operation": "exact copy",
+      "review": "Reviewed code and literals; generic instructions/fixtures only",
+      "source_sha256": "49c9d054bc7bbc4a71849e64cc1a57e3c4196e75e00fd75af377f53b251e6542"
+    },
+    {
+      "path": "src/ollama_client.py",
+      "bytes": 7839,
+      "sha256": "dfe9dc4d8b1e263773e38d465fb516d6b20c8449d8e3318876d1f04aa1949e62",
+      "source": "src/ollama_client.py",
+      "operation": "exact copy",
+      "review": "Reviewed code and literals; generic instructions/fixtures only",
+      "source_sha256": "dfe9dc4d8b1e263773e38d465fb516d6b20c8449d8e3318876d1f04aa1949e62"
+    },
+    {
+      "path": "src/pilot_test.py",
+      "bytes": 8237,
+      "sha256": "871c240cb69e503c28e4ec5412700c4e1f50fba4f21e014d8847ea059d387b92",
+      "source": "src/pilot_test.py",
+      "operation": "exact copy",
+      "review": "Reviewed code and literals; generic instructions/fixtures only",
+      "source_sha256": "871c240cb69e503c28e4ec5412700c4e1f50fba4f21e014d8847ea059d387b92"
+    },
+    {
+      "path": "src/prepare_dataset.py",
+      "bytes": 11489,
+      "sha256": "53680dc618363d842ad945b337908e4694423c6620f93b7f11df37e9ddbef2a6",
+      "source": "src/prepare_dataset.py",
+      "operation": "exact copy",
+      "review": "Reviewed code and literals; generic instructions/fixtures only",
+      "source_sha256": "53680dc618363d842ad945b337908e4694423c6620f93b7f11df37e9ddbef2a6"
+    },
+    {
+      "path": "src/run_experiment.py",
+      "bytes": 16225,
+      "sha256": "329861ff8c47151a511a3c283abe8083515d6ba3f18b7665fa9f2fb6b8bf4ee2",
+      "source": "src/run_experiment.py",
+      "operation": "exact copy",
+      "review": "Reviewed code and literals; generic instructions/fixtures only",
+      "source_sha256": "329861ff8c47151a511a3c283abe8083515d6ba3f18b7665fa9f2fb6b8bf4ee2"
+    },
+    {
+      "path": "src/seed_experiment.py",
+      "bytes": 4443,
+      "sha256": "9cd2f1373c1479ffc6e44d898a49cd7353389c44860974da9043895212681998",
+      "source": "src/seed_experiment.py",
+      "operation": "exact copy",
+      "review": "Reviewed code and literals; generic instructions/fixtures only",
+      "source_sha256": "9cd2f1373c1479ffc6e44d898a49cd7353389c44860974da9043895212681998"
+    },
+    {
+      "path": "tests/test_analysis.py",
+      "bytes": 13942,
+      "sha256": "57e6c2f997d0004961380e812bec56ed7b0f219efcb10daaf8d35439718cb44d",
+      "source": "tests/test_analysis.py",
+      "operation": "exact copy",
+      "review": "Synthetic fixtures and/or artifact paths; no original student comments",
+      "source_sha256": "57e6c2f997d0004961380e812bec56ed7b0f219efcb10daaf8d35439718cb44d"
+    },
+    {
+      "path": "tests/test_experiment.py",
+      "bytes": 13227,
+      "sha256": "cf72e983c26f9c1d20f3861cfd8a71d131bde502e233fe97be3d9dddac7c8fc1",
+      "source": "tests/test_experiment.py",
+      "operation": "exact copy",
+      "review": "Synthetic fixtures and/or artifact paths; no original student comments",
+      "source_sha256": "cf72e983c26f9c1d20f3861cfd8a71d131bde502e233fe97be3d9dddac7c8fc1"
+    },
+    {
+      "path": "tests/test_metrics.py",
+      "bytes": 9521,
+      "sha256": "fd807a5181237b0b3b079df1cbec297e65503fdeced8851b37351bbea6b95bde",
+      "source": "tests/test_metrics.py",
+      "operation": "exact copy",
+      "review": "Synthetic fixtures and/or artifact paths; no original student comments",
+      "source_sha256": "fd807a5181237b0b3b079df1cbec297e65503fdeced8851b37351bbea6b95bde"
+    },
+    {
+      "path": "tests/test_safe_cli.py",
+      "bytes": 4398,
+      "sha256": "330e1c2b1f707bb204406b0810b0b0b05252e18244dc0b0179110a01e06349ee",
+      "source": "tests/test_safe_cli.py",
+      "operation": "exact copy",
+      "review": "Synthetic fixtures and/or artifact paths; no original student comments",
+      "source_sha256": "330e1c2b1f707bb204406b0810b0b0b05252e18244dc0b0179110a01e06349ee"
+    },
+    {
+      "path": "tools/run_offline_tests.py",
+      "bytes": 861,
+      "sha256": "033211a0c725264c1c93295a9d29296036ea1439c7f8c4aee6af1248dafbc9b6",
+      "source": "docs/public_templates/tools/run_offline_tests.py",
+      "operation": "reviewed publication documentation/tool",
+      "review": "New English documentation; no held example text",
+      "source_sha256": "033211a0c725264c1c93295a9d29296036ea1439c7f8c4aee6af1248dafbc9b6"
+    },
+    {
+      "path": "tools/verify_package.py",
+      "bytes": 1183,
+      "sha256": "8d630a5d32f11cf32abfbac76f463f653cd53dde9154d8425ae2379d0516506b",
+      "source": "docs/public_templates/tools/verify_package.py",
+      "operation": "reviewed publication documentation/tool",
+      "review": "New English documentation; no held example text",
+      "source_sha256": "8d630a5d32f11cf32abfbac76f463f653cd53dde9154d8425ae2379d0516506b"
+    }
+  ],
+  "payload_file_count": 57,
+  "payload_bytes": 1695133,
+  "manifest_path": "docs/public_release_manifest.json",
+  "manifest_self_hash_excluded": true,
+  "package_file_count_including_manifest": 58,
+  "runtime_directories_excluded": [
+    ".git",
+    ".venv",
+    ".cache",
+    "__pycache__"
+  ],
+  "historical_integrity": "175/177 original hashes match current files; two explicitly authorized CLI source revisions are documented separately",
+  "public_offline_test_count": 48,
+  "artifact_dependent_tests": [
+    {
+      "module": "test_experiment.py",
+      "class": "MainExperimentTests",
+      "test_count": 16,
+      "tests": [
+        "test_plan_has_450_unique_pairs",
+        "test_six_permutations_are_balanced",
+        "test_order_is_deterministic_and_seed_separate",
+        "test_frozen_requests_and_no_references",
+        "test_changed_generation_parameter_rejected",
+        "test_pinned_dataset_hash_rejected",
+        "test_missing_main_record",
+        "test_duplicate_main_record",
+        "test_wrong_main_reference",
+        "test_preflight_blocks_all_inference",
+        "test_warmup_failure_and_unique_directories",
+        "test_interruption_retains_flushed_records",
+        "test_full_mock_run_and_evaluation_with_failure",
+        "test_mean_and_aggregate_rates_differ",
+        "test_pilot_backward_compatibility_and_original_files_unchanged",
+        "test_metric_signatures_remain_exact"
+      ],
+      "reason": "Needs selected CSVs, pinned metadata and complete pilot artifacts"
+    },
+    {
+      "module": "test_analysis.py",
+      "class": "RealArtifactTests",
+      "test_count": 8,
+      "tests": [
+        "test_real_150_sources_and_450_records_group_correctly",
+        "test_real_diversity_counts_total_150",
+        "test_reported_main_scores_verified_from_files",
+        "test_pngs_are_valid_300_dpi_and_nonempty",
+        "test_pdfs_are_nonempty_vector_documents",
+        "test_figures_use_real_artifact_provenance",
+        "test_bootstrap_cache_has_correct_draw_and_input_provenance",
+        "test_candidate_records_match_original_outputs"
+      ],
+      "reason": "Needs full main/pilot artifacts, historical snapshots and figure provenance"
+    },
+    {
+      "module": "test_defense.py",
+      "class": "DefenseTests",
+      "test_count": 23,
+      "tests": [
+        "test_seed_plan_40_unique_measurements_and_repeat_labels",
+        "test_seed_payload_changes_only_temperature_and_seed",
+        "test_default_seed_and_config_remain_42",
+        "test_ablation_exact_source_diff_and_10_measurements",
+        "test_ablation_changes_only_system_message",
+        "test_comparison_same_first_five_at_two_temperatures",
+        "test_live_metrics_reuse_corpus_not_sentence_mean",
+        "test_failure_scores_empty_but_preserves_original",
+        "test_unseen_actual_selected_and_local_cache",
+        "test_overlap_checker_detects_whitespace_case_variants",
+        "test_unseen_has_no_references_or_scores",
+        "test_seed_runner_separate_warmup_and_all_attempts",
+        "test_cross_seed_does_not_double_count_seed42",
+        "test_failed_outputs_do_not_count_as_matching_translations",
+        "test_ablation_runner_and_analysis",
+        "test_preflight_failure_produces_no_fake_measurements",
+        "test_warmup_failure_blocks_measured_requests",
+        "test_unique_run_directories",
+        "test_real_recorded_disagreement_scores_and_ngrams",
+        "test_recorded_demo_never_calls_live_inference",
+        "test_live_comparison_mocked_end_to_end",
+        "test_live_flag_keeps_recorded_and_fresh_outputs_separate",
+        "test_main_data_metrics_and_human_review_hashes_unchanged"
+      ],
+      "reason": "Module withheld due held fragment assertion; needs datasets/cache, canonical runs and historical manifests"
+    },
+    {
+      "module": "test_human_evaluation.py",
+      "class": "HumanEvaluationTests",
+      "test_count": 7,
+      "tests": [
+        "test_student_decisions_and_pending_rows_preserved",
+        "test_summary_matches_csv_and_requested_totals",
+        "test_english_translations_keep_original_comments_separate",
+        "test_summary_recalculates_changed_fixture_score",
+        "test_summary_rejects_changed_source_evidence",
+        "test_full_analysis_rerun_preserves_reviews_and_uses_bootstrap_cache",
+        "test_frozen_artifacts_match_pre_finalization_hashes"
+      ],
+      "reason": "Module withheld because it embeds original student comments; needs private reviews and snapshots"
+    }
+  ],
+  "limitation": "Pattern scanning and manual review do not prove absence of all sensitive content. No redistribution permission or code license is granted."
+}

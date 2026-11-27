@@ -1,0 +1,32 @@
+{
+  "revision": "Phase 6.2 safe CLI only",
+  "authorization": "Explicit student request; no experiment algorithm or generation change",
+  "changes": [
+    {
+      "path": "src/pilot_test.py",
+      "historical_snapshot": "docs/cli_originals/pilot_test.py",
+      "before_sha256": "00db1fa951ebab20c94f00f5e44566a007a9592637654a0d18907ad9a1f4d2ee",
+      "after_sha256": "871c240cb69e503c28e4ec5412700c4e1f50fba4f21e014d8847ea059d387b92",
+      "algorithm_ast_unchanged_after_removing_cli_wrapper": true,
+      "diff": "--- historical/pilot_test.py\n+++ current/pilot_test.py\n@@ -1,5 +1,6 @@\n \"\"\"Run one warm-up and 30 measured local requests on development data only.\"\"\"\n \n+import argparse\n import csv\n import json\n import platform\n@@ -49,7 +50,9 @@\n     return groups\n \n \n-def main():\n+def main(argv=None):\n+    parser = argparse.ArgumentParser(description=__doc__, allow_abbrev=False)\n+    parser.parse_args(argv)\n     started = datetime.now(timezone.utc).isoformat()\n     run_dir = config.PILOT_DIR / datetime.now(timezone.utc).strftime(\"%Y%m%dT%H%M%S_%fZ\")\n     run_dir.mkdir(parents=True, exist_ok=False)\n"
+    },
+    {
+      "path": "src/run_experiment.py",
+      "historical_snapshot": "docs/cli_originals/run_experiment.py",
+      "before_sha256": "e7e2a5c858b70e4d9c842d863e63bfcca063599262ff7f3ed98b02193bfa54bc",
+      "after_sha256": "329861ff8c47151a511a3c283abe8083515d6ba3f18b7665fa9f2fb6b8bf4ee2",
+      "algorithm_ast_unchanged_after_removing_cli_wrapper": true,
+      "diff": "--- historical/run_experiment.py\n+++ current/run_experiment.py\n@@ -1,5 +1,6 @@\n \"\"\"Run the frozen, balanced 150-by-3 local translation experiment.\"\"\"\n \n+import argparse\n import csv\n import itertools\n import json\n@@ -265,7 +266,9 @@\n     return run_dir, status\n \n \n-def main():\n+def main(argv=None):\n+    parser = argparse.ArgumentParser(description=__doc__, allow_abbrev=False)\n+    parser.parse_args(argv)\n     def interrupt(signum, frame):\n         raise KeyboardInterrupt\n     signal.signal(signal.SIGTERM, interrupt)\n"
+    }
+  ],
+  "new_tests": "tests/test_safe_cli.py",
+  "historical_manifest": "docs/phase6_protected_hashes.json",
+  "historical_manifest_sha256": "cc8c4e3d384f68e73366aba77314443265ed307b313e15c55e6ae711fb191e0a",
+  "historical_count": 177,
+  "exact_matches": 175,
+  "authorized_mismatches": [
+    "src/pilot_test.py",
+    "src/run_experiment.py"
+  ],
+  "historical_tests_unchanged": true
+}

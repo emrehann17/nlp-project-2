@@ -1,0 +1,158 @@
+{
+  "temperatures": {
+    "0.1": {
+      "same_seed": {
+        "planned_pairs": 5,
+        "eligible_pairs": 5,
+        "matching_pairs": 5,
+        "excluded_failed_pairs": 0,
+        "exact_match_rate": 1.0
+      },
+      "different_seeds": {
+        "planned_pairs": 15,
+        "eligible_pairs": 15,
+        "matching_pairs": 13,
+        "excluded_failed_pairs": 0,
+        "exact_match_rate": 0.8666666666666667
+      },
+      "corpus_scores": {
+        "seed_42_repeat_1": {
+          "sample_count": 5,
+          "failure_count": 0,
+          "bleu": 8.602561374059697,
+          "meteor_raw": 0.3764204487424327,
+          "meteor": 37.64204487424327,
+          "chrf": 32.32417246856018
+        },
+        "seed_42_repeat_2": {
+          "sample_count": 5,
+          "failure_count": 0,
+          "bleu": 8.602561374059697,
+          "meteor_raw": 0.3764204487424327,
+          "meteor": 37.64204487424327,
+          "chrf": 32.32417246856018
+        },
+        "seed_43_repeat_1": {
+          "sample_count": 5,
+          "failure_count": 0,
+          "bleu": 3.4392751967786896,
+          "meteor_raw": 0.3588605358884022,
+          "meteor": 35.88605358884022,
+          "chrf": 31.072568576155955
+        },
+        "seed_44_repeat_1": {
+          "sample_count": 5,
+          "failure_count": 0,
+          "bleu": 3.4392751967786896,
+          "meteor_raw": 0.3588605358884022,
+          "meteor": 35.88605358884022,
+          "chrf": 31.072568576155955
+        }
+      },
+      "seed_score_differences": {
+        "43_minus_42": {
+          "bleu": -5.163286177281007,
+          "meteor": -1.7559912854030486,
+          "chrf": -1.2516038924042228
+        },
+        "44_minus_42": {
+          "bleu": -5.163286177281007,
+          "meteor": -1.7559912854030486,
+          "chrf": -1.2516038924042228
+        },
+        "44_minus_43": {
+          "bleu": 0.0,
+          "meteor": 0.0,
+          "chrf": 0.0
+        }
+      },
+      "same_seed_repeat_difference": {
+        "bleu": 0.0,
+        "meteor": 0.0,
+        "chrf": 0.0
+      },
+      "inference_failure_count": 0
+    },
+    "1.2": {
+      "same_seed": {
+        "planned_pairs": 5,
+        "eligible_pairs": 5,
+        "matching_pairs": 5,
+        "excluded_failed_pairs": 0,
+        "exact_match_rate": 1.0
+      },
+      "different_seeds": {
+        "planned_pairs": 15,
+        "eligible_pairs": 15,
+        "matching_pairs": 6,
+        "excluded_failed_pairs": 0,
+        "exact_match_rate": 0.4
+      },
+      "corpus_scores": {
+        "seed_42_repeat_1": {
+          "sample_count": 5,
+          "failure_count": 0,
+          "bleu": 10.577534370325278,
+          "meteor_raw": 0.42485684393225687,
+          "meteor": 42.48568439322569,
+          "chrf": 42.23627461599776
+        },
+        "seed_42_repeat_2": {
+          "sample_count": 5,
+          "failure_count": 0,
+          "bleu": 10.577534370325278,
+          "meteor_raw": 0.42485684393225687,
+          "meteor": 42.48568439322569,
+          "chrf": 42.23627461599776
+        },
+        "seed_43_repeat_1": {
+          "sample_count": 5,
+          "failure_count": 0,
+          "bleu": 9.071665777561606,
+          "meteor_raw": 0.3558563879822149,
+          "meteor": 35.58563879822149,
+          "chrf": 31.56191015720426
+        },
+        "seed_44_repeat_1": {
+          "sample_count": 5,
+          "failure_count": 0,
+          "bleu": 8.602561374059697,
+          "meteor_raw": 0.3764204487424327,
+          "meteor": 37.64204487424327,
+          "chrf": 33.581574088405944
+        }
+      },
+      "seed_score_differences": {
+        "43_minus_42": {
+          "bleu": -1.5058685927636724,
+          "meteor": -6.900045595004201,
+          "chrf": -10.674364458793498
+        },
+        "44_minus_42": {
+          "bleu": -1.9749729962655813,
+          "meteor": -4.843639518982421,
+          "chrf": -8.654700527591814
+        },
+        "44_minus_43": {
+          "bleu": -0.46910440350190896,
+          "meteor": 2.05640607602178,
+          "chrf": 2.019663931201684
+        }
+      },
+      "same_seed_repeat_difference": {
+        "bleu": 0.0,
+        "meteor": 0.0,
+        "chrf": 0.0
+      },
+      "inference_failure_count": 0
+    }
+  },
+  "limitations": [
+    "Exact matching uses original strings; failed outputs are excluded from equality and diversity.",
+    "Cross-seed pairs use repeat 1 only: (42,43), (42,44), (43,44) per source.",
+    "Each seed corpus has five sources; seed 42 repeat 2 is scored separately.",
+    "Same seed does not guarantee determinism across hardware/software conditions.",
+    "Five development sources do not establish general model quality.",
+    "Fixed execution order is not a balanced latency benchmark."
+  ]
+}

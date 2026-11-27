@@ -1,0 +1,39 @@
+{
+  "specification": {
+    "resampling_unit": "source sample_id",
+    "sample_size": 150,
+    "repetitions": 1000,
+    "bootstrap_seed": 2026,
+    "rng": "numpy.default_rng / PCG64",
+    "confidence_level": 0.95,
+    "interval": "percentile; numpy.percentile method=linear; 2.5 and 97.5 percentiles",
+    "paired": "One shared index draw for all three temperatures per repetition",
+    "metric_calculation": "Direct corpus BLEU/chrF; mean of existing sentence METEOR ×100",
+    "limitations": "Exploratory; no multiplicity correction; conditional on one generation seed and these references; not generation variability",
+    "python": "3.12.3",
+    "numpy": "2.5.5",
+    "input_hashes": {
+      "translations.jsonl": "efe6ad6a5e708c9b1d2a06910ea65d7ec885d8d26985189703bf97f5f732f394",
+      "environment.json": "62902ffd76d5525b24e12b3b2ead4f9fe8cd646a9b5c98908260c4b5ad922525",
+      "preflight.json": "be020be7041d972810ca6c20e93f3b319a1f5c1794cc5ee097a80917b03a7cfd",
+      "translations.csv": "f00efba274f1e837fbddd9cb54195062f8ad5a064b13d2fc9efbc0ff251a25ee",
+      "run_config.json": "fbbd573111097226ce05cefa466ecf88ef9a885200abfb88d0e418d1cc225a03",
+      "execution_order.json": "5b48f78ffba3135ff462a7fccd0d77fe5f6e06019dead8912b8676c2bbc85b4b",
+      "run_summary.json": "82742da284e40b17fab6c3f57f342b93f064004001beffcc0c7bf0bbd9979e4e",
+      "raw_responses.jsonl": "1905cfcc0ed43d705f5052e9131a8fdcc96f7d03cfd058aac452f50a8f6a6240",
+      "warmup.json": "813bc86002876d6710aaad5c37c474132d4bce8bcc00860cc09ec223d2dd58d7",
+      "evaluation/corpus_metrics.json": "7513267049b748b18ef84fb52724724b00fbf9c059c47401ad4c208ed00649cb",
+      "evaluation/sentence_metrics.csv": "70378a86e3ad42383df2b56128e45ac79c5bd701b0f8f87a6835209f4acb76d3",
+      "evaluation/metric_settings.json": "81f8121fa62e7baf70b7688f06650da02b99ac5e7d12037eecf13eecf947a8a8",
+      "evaluation/corpus_metrics.csv": "6fb2e379afb5bc1caf775c752639f93dc65518baa22c2e7b7d8e107f22721233"
+    },
+    "metric_signatures": {
+      "bleu_corpus": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0",
+      "bleu_sentence": "nrefs:1|case:mixed|eff:yes|tok:13a|smooth:exp|version:2.6.0",
+      "chrf_corpus": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0"
+    },
+    "metrics_code_sha256": "49c9d054bc7bbc4a71849e64cc1a57e3c4196e75e00fd75af377f53b251e6542"
+  },
+  "resampling_indices_sha256": "93bc9faf4a8ead0ab60161961af5995afa7023e270e159fa9b49a083f763e410",
+  "results_sha256": "f56f4d6711b777be3db4f9a045489e44ced1cd745b0e7bf805dec4c55c535360"
+}

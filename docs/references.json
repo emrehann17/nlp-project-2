@@ -1,0 +1,8 @@
+[
+  {"id":1,"authors":"K. Papineni, S. Roukos, T. Ward, and W.-J. Zhu","year":"2002","title":"Bleu: a Method for Automatic Evaluation of Machine Translation","venue":"ACL, pp. 311–318","doi":"10.3115/1073083.1073135","url":"https://aclanthology.org/P02-1040/","verified":"2026-11-27"},
+  {"id":2,"authors":"S. Banerjee and A. Lavie","year":"2005","title":"METEOR: An Automatic Metric for MT Evaluation with Improved Correlation with Human Judgments","venue":"ACL Workshop on Intrinsic and Extrinsic Evaluation Measures for MT and/or Summarization, pp. 65–72","doi":null,"url":"https://aclanthology.org/W05-0909/","verified":"2026-11-27","note":"No DOI listed by the ACL Anthology; none invented."},
+  {"id":3,"authors":"M. Popović","year":"2015","title":"chrF: character n-gram F-score for automatic MT evaluation","venue":"WMT, pp. 392–395","doi":"10.18653/v1/W15-3049","url":"https://aclanthology.org/W15-3049/","verified":"2026-11-27"},
+  {"id":4,"authors":"M. Post","year":"2018","title":"A Call for Clarity in Reporting BLEU Scores","venue":"WMT, pp. 186–191","doi":"10.18653/v1/W18-6319","url":"https://aclanthology.org/W18-6319/","verified":"2026-11-27"},
+  {"id":5,"authors":"B. Zhang, P. Williams, I. Titov, and R. Sennrich","year":"2020","title":"Improving Massively Multilingual Neural Machine Translation and Zero-Shot Translation","venue":"ACL, pp. 1628–1639","doi":"10.18653/v1/2020.acl-main.148","url":"https://aclanthology.org/2020.acl-main.148/","verified":"2026-11-27"},
+  {"id":6,"authors":"Qwen Team","year":"2025","title":"Qwen3-4B-Instruct-2507","venue":"Official model card; Apache-2.0; accessed 27 Nov. 2026","doi":null,"url":"https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507","verified":"2026-11-27"}
+]

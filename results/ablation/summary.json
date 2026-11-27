@@ -1,0 +1,20 @@
+{
+  "corpus_scores": {
+    "original": {
+      "sample_count": 5,
+      "failure_count": 0,
+      "bleu": 8.602561374059697,
+      "meteor_raw": 0.37638555385022854,
+      "meteor": 37.638555385022855,
+      "chrf": 32.34112975434292
+    },
+    "without_system": {
+      "sample_count": 5,
+      "failure_count": 2,
+      "bleu": 0.3691168152786644,
+      "meteor_raw": 0.031241328402576134,
+      "meteor": 3.1241328402576136,
+      "chrf": 7.495932088613076
+    }
+  }
+}
