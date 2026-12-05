@@ -1,25 +1,43 @@
 {
   "schema": 1,
-  "status": "Unpublished candidate; student review required",
+  "status": "Public submission report prepared; student verification remains required; no commit or push performed",
   "copy_policy": "Explicit path and field allowlists; never copy the whole research archive",
   "files": [
     {
       "path": ".gitignore",
-      "bytes": 916,
-      "sha256": "6565bdcedd32f466924099ca69290fca15680d13dffd9e4a02df0c8a63acfcc4",
+      "bytes": 904,
+      "sha256": "00ae1e33e322f48a397d42529473782a447f33f4ed4ea003ac121f0bb05d15a4",
       "source": ".gitignore",
-      "operation": "public-only exclusion additions",
-      "review": "Prevent accidental addition of locally reconstructed text",
-      "source_sha256": "c0b9d14b1e983498da64f1845184056624138484521cdf596c1dc969b3f68945"
+      "operation": "submission-report-v1 publication revision",
+      "review": "Public-report link, exclusion rule or redaction-provenance update; historical fields retained in previous_release_entry",
+      "source_sha256": "c0b9d14b1e983498da64f1845184056624138484521cdf596c1dc969b3f68945",
+      "previous_release_entry": {
+        "path": ".gitignore",
+        "bytes": 916,
+        "sha256": "6565bdcedd32f466924099ca69290fca15680d13dffd9e4a02df0c8a63acfcc4",
+        "source": ".gitignore",
+        "operation": "public-only exclusion additions",
+        "review": "Prevent accidental addition of locally reconstructed text",
+        "source_sha256": "c0b9d14b1e983498da64f1845184056624138484521cdf596c1dc969b3f68945"
+      }
     },
     {
       "path": "README.md",
-      "bytes": 13975,
-      "sha256": "0f30f0d2c906730843450f5e97c032a877d11f0613f26d3696bebabcbd115e21",
+      "bytes": 15285,
+      "sha256": "a14dd07f7393326411fe1e2c8eb9ec570979a16c223eb949e8943c2187b84dbc",
       "source": "docs/public_templates/README.md",
-      "operation": "reviewed publication documentation/tool",
-      "review": "New English documentation; no held example text",
-      "source_sha256": "44344fb24e6f9415b9b02d43ce90763b9e3a89ba819309105a79d0727e9115f4"
+      "operation": "submission-report-v1 publication revision",
+      "review": "Public-report link, exclusion rule or redaction-provenance update; historical fields retained in previous_release_entry",
+      "source_sha256": "44344fb24e6f9415b9b02d43ce90763b9e3a89ba819309105a79d0727e9115f4",
+      "previous_release_entry": {
+        "path": "README.md",
+        "bytes": 13975,
+        "sha256": "0f30f0d2c906730843450f5e97c032a877d11f0613f26d3696bebabcbd115e21",
+        "source": "docs/public_templates/README.md",
+        "operation": "reviewed publication documentation/tool",
+        "review": "New English documentation; no held example text",
+        "source_sha256": "44344fb24e6f9415b9b02d43ce90763b9e3a89ba819309105a79d0727e9115f4"
+      }
     },
     {
       "path": "data/dataset_metadata.json",
@@ -50,12 +68,21 @@
     },
     {
       "path": "docs/redaction_manifest.json",
-      "bytes": 3366,
-      "sha256": "342d45420f0370e8abcffe637048a36138a92a3bcc5a0afed830b3133b22489b",
+      "bytes": 5709,
+      "sha256": "57e28d24a68a08a7539b699979c29a13c5c10194108431e8bb8134c924471abc",
       "source": null,
-      "operation": "generated redaction record",
-      "review": "Content reviewed for this allowlist",
-      "source_sha256": null
+      "operation": "submission-report-v1 publication revision",
+      "review": "Public-report link, exclusion rule or redaction-provenance update; historical fields retained in previous_release_entry",
+      "source_sha256": null,
+      "previous_release_entry": {
+        "path": "docs/redaction_manifest.json",
+        "bytes": 3366,
+        "sha256": "342d45420f0370e8abcffe637048a36138a92a3bcc5a0afed830b3133b22489b",
+        "source": null,
+        "operation": "generated redaction record",
+        "review": "Content reviewed for this allowlist",
+        "source_sha256": null
+      }
     },
     {
       "path": "docs/references.json",
@@ -74,6 +101,15 @@
       "operation": "generated dependency inventory",
       "review": "Content reviewed for this allowlist",
       "source_sha256": null
+    },
+    {
+      "path": "report.pdf",
+      "bytes": 224345,
+      "sha256": "7e6fc4059c7b781ca4f7ff3677208a92fa5cd1b59fbc8ebc6a24df17b015691f",
+      "source": "report.pdf (original research archive)",
+      "source_sha256": "a5210317d4b0e39d26eeea3ec5667c2d59c94c13a7c657d7ef32400f30c9625b",
+      "operation": "Separately rebuilt publication-safe report from validated recorded evidence",
+      "review": "Four English A4 pages; approved author name only; dataset quotations and verbatim outputs/comments excluded; five confirmed disagreements retained; student verification required"
     },
     {
       "path": "requirements.txt",
@@ -517,11 +553,11 @@
       "source_sha256": "8d630a5d32f11cf32abfbac76f463f653cd53dde9154d8425ae2379d0516506b"
     }
   ],
-  "payload_file_count": 57,
-  "payload_bytes": 1695133,
+  "payload_file_count": 58,
+  "payload_bytes": 1923119,
   "manifest_path": "docs/public_release_manifest.json",
   "manifest_self_hash_excluded": true,
-  "package_file_count_including_manifest": 58,
+  "package_file_count_including_manifest": 59,
   "runtime_directories_excluded": [
     ".git",
     ".venv",
@@ -618,5 +654,215 @@
       "reason": "Module withheld because it embeds original student comments; needs private reviews and snapshots"
     }
   ],
-  "limitation": "Pattern scanning and manual review do not prove absence of all sensitive content. No redistribution permission or code license is granted."
+  "limitation": "Pattern scanning and manual review do not prove absence of all sensitive content. No redistribution permission or code license is granted.",
+  "release_revision": {
+    "id": "submission-report-v1",
+    "date": "2026-12-05",
+    "basis_commit": "f05422a75520a551ba8efed008a2b188c3b0eb97",
+    "previous_manifest_sha256": "c5aa49816fe4c7e117b06e2cc145fd4bd7097ad03db0711ce0f77b26267d4b50",
+    "previous_manifest_status": "Unpublished candidate; student review required",
+    "previous_package_file_count": 58,
+    "previous_payload_bytes": 1695133,
+    "previous_redaction_manifest_sha256": "342d45420f0370e8abcffe637048a36138a92a3bcc5a0afed830b3133b22489b",
+    "author_publication_authorization": "User explicitly approved Emrehan Metin; prohibited student ID and requested removal of course code/instructor placeholders.",
+    "student_verification": "Required before submission; not asserted complete.",
+    "scientific_provenance": {
+      "original_report_sha256": "a5210317d4b0e39d26eeea3ec5667c2d59c94c13a7c657d7ef32400f30c9625b",
+      "original_editable_report_sha256": {
+        "report/metadata.json": "5de3bdc08f3a230d4e1535a62930a72d801d3d27e701d127a48a83c8113f74d9",
+        "report/manuscript.json": "1610fd6b85adf63734b4e38fce281035e8f84cc336e76322952f21091187bb61",
+        "report/build_report.py": "1195436fc45051f9ba73bfabd0a3ab20b1a91e01fa3dcd45dbf156333ba8cbf2",
+        "report/evidence.json": "6e097905696ba661cb2528719431f1ccffda9815510d60d5890a256e72338604"
+      },
+      "human_evaluation": {
+        "human_review_csv_sha256": "ae6c91a42a0f9e6aa28cb8f8938a9d843c1236e6ad42a4ec649a8ff97adcff7e",
+        "sentence_metrics_csv_sha256": "70378a86e3ad42383df2b56128e45ac79c5bd701b0f8f87a6835209f4acb76d3",
+        "english_explanations_sha256": "654bf516f0992b1e2533856d6bbee276e61b9f30034a1019a4766b728a66e14b",
+        "ratings": "Student judgments supplied by the user; not generated by the assistant",
+        "english_explanations": "Editorial translations of student comments; not new human judgments",
+        "metric_scale": "Stored sentence BLEU, METEOR x100, chrF; no metric recomputation",
+        "decision_policy": "Explicit student yes/no decisions; no score threshold or agent override"
+      },
+      "experiment_changes": "None; no new inference or human ratings. Canonical artifact validation recomputed scores in memory only.",
+      "historical_hashes": "Original archive and historical integrity records retained; current release hashes do not replace experimental hashes."
+    },
+    "original_report_findings": {
+      "pages": 4,
+      "language": "English prose; original Turkish dataset excerpts",
+      "identity_placeholders": [
+        "Student name",
+        "Student ID",
+        "Course code",
+        "Instructor"
+      ],
+      "draft_notice": "Academic draft for student verification",
+      "unfinished_scientific_sections": false,
+      "pending_human_candidates": 16,
+      "deadline_timezone": "Original metadata says timezone to be confirmed; not presented as a verified deadline in the public report."
+    },
+    "rights_review": {
+      "dataset_card": "https://huggingface.co/datasets/Helsinki-NLP/opus-100",
+      "dataset_card_license": "unknown; checked during this revision",
+      "opus_documentation": "https://opus.nlpl.eu/opus-100.php",
+      "decision": "Omit source/reference/output quotations and verbatim comments; retain numerical evidence and editorial analytical explanations.",
+      "unresolved": "Redistribution of original text-bearing evidence remains uncleared; it is excluded from this release."
+    },
+    "validation": {
+      "report_pdf_sha256": "7e6fc4059c7b781ca4f7ff3677208a92fa5cd1b59fbc8ebc6a24df17b015691f",
+      "page_count": 4,
+      "page_size_pt": [
+        595.276,
+        841.89
+      ],
+      "language": "English; manually read all four pages",
+      "visual_inspection": "All four pages rendered at 144 DPI and reviewed; readable tables, chart, references; no clipping or overlaps.",
+      "independent_poppler_layout": {
+        "page_count": 4,
+        "pages": [
+          {
+            "page": 1,
+            "extracted_words": 482,
+            "out_of_page_words": 0,
+            "out_of_content_frame_words": 0,
+            "text_bbox_pt": [
+              40.0,
+              22.732062,
+              553.950299,
+              820.568688
+            ],
+            "minimum_left_margin_pt": 40.0,
+            "minimum_right_margin_pt": 41.325701
+          },
+          {
+            "page": 2,
+            "extracted_words": 311,
+            "out_of_page_words": 0,
+            "out_of_content_frame_words": 0,
+            "text_bbox_pt": [
+              40.0,
+              22.732062,
+              553.453529,
+              820.568688
+            ],
+            "minimum_left_margin_pt": 40.0,
+            "minimum_right_margin_pt": 41.822471
+          },
+          {
+            "page": 3,
+            "extracted_words": 466,
+            "out_of_page_words": 0,
+            "out_of_content_frame_words": 0,
+            "text_bbox_pt": [
+              40.0,
+              22.732062,
+              554.024721,
+              820.568688
+            ],
+            "minimum_left_margin_pt": 40.0,
+            "minimum_right_margin_pt": 41.251279
+          },
+          {
+            "page": 4,
+            "extracted_words": 475,
+            "out_of_page_words": 0,
+            "out_of_content_frame_words": 0,
+            "text_bbox_pt": [
+              40.0,
+              22.732062,
+              553.769805,
+              820.568688
+            ],
+            "minimum_left_margin_pt": 40.0,
+            "minimum_right_margin_pt": 41.506195
+          }
+        ]
+      },
+      "builder_layout": {
+        "horizontal_margin_pt": 40,
+        "body_font_pt": 10.3,
+        "human_table_font_pt": 9.7,
+        "references_font_pt": 9,
+        "overflow_checks": "Original bounds checks retained unchanged"
+      },
+      "identity_and_placeholders": "Approved name only; no student ID, course code, instructor fields or draft placeholders in PDF.",
+      "metadata": "Approved author Emrehan Metin; no creation/modification date, XMP, attachments, JavaScript, encryption or local paths.",
+      "figure_pdf_metadata_review": "All seven original figure PDFs reviewed: no author identity, attachments, JavaScript or XMP; original timestamps preserved.",
+      "scientific_checks": {
+        "canonical_collection": "PASS; offline read-only validation of saved requests, raw outputs, metrics, human records, seed/ablation summaries and stored bootstrap intervals",
+        "evidence_input_hashes_verified": 91,
+        "main_table_values": 9,
+        "ablation_table_values": 6,
+        "confirmed_case_metric_values": 15,
+        "confirmed_case_human_ratings": 10,
+        "confirmed_cases": [
+          "test_107",
+          "test_075",
+          "test_097",
+          "test_007",
+          "test_074"
+        ],
+        "no_new_inference": true,
+        "original_methods_results_limitations_prose_preserved": true
+      },
+      "links": {
+        "relative_links_checked": 20,
+        "report_relative_links_checked": 3,
+        "pdf_distinct_bibliography_targets": [
+          "https://aclanthology.org/2020.acl-main.148/",
+          "https://aclanthology.org/P02-1040/",
+          "https://aclanthology.org/W05-0909/",
+          "https://aclanthology.org/W15-3049/",
+          "https://aclanthology.org/W18-6319/",
+          "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507"
+        ],
+        "bibliography_web_check": "All six hyperlink targets opened successfully; DOI identifiers match official ACL bibliographic entries. DOI resolver endpoints were not accessible through the web tool; PDF links use the verified publisher pages."
+      },
+      "privacy_scan": {
+        "held_texts_compared": 727,
+        "match_policy": "Whitespace-normalized complete held dataset/output/comment strings at least 20 characters; manually reviewed analytical summaries for fragments",
+        "matches": 0,
+        "credential_email_homepath_pattern_matches": 0,
+        "scope": "All prospective text payload files, extracted report text and report metadata; seven figure PDF metadata records reviewed separately",
+        "limitation": "Pattern scanning is not proof against every possible disclosure."
+      },
+      "archive_preservation": {
+        "files_checked": 443,
+        "changed_files": 0,
+        "preexisting_untracked_run_directories": 10
+      },
+      "offline_tests": {
+        "command": "python3 tools/run_offline_tests.py",
+        "passed": 48,
+        "failures": 0,
+        "errors": 0,
+        "scope": "Archive-independent public suite only; no claim that the full archive suite passed."
+      },
+      "package_verification": {
+        "expected_payload_files": 58,
+        "expected_total_files": 59,
+        "checks_unchanged": true,
+        "prospective_inventory_sha256_bytes": "PASS"
+      },
+      "git_safety": {
+        "initial_index": "Empty",
+        "reviewed_change_paths": [
+          ".gitignore",
+          "README.md",
+          "docs/public_release_manifest.json",
+          "docs/redaction_manifest.json",
+          "report.pdf"
+        ],
+        "commit_or_push_performed": false,
+        "temporary_index_review": "PASS: exact five paths, 59-file tree, manifest bytes/hashes match staged blobs, git diff --cached --check passed",
+        "actual_index": "Unchanged and empty",
+        "personal_commit_email": "Existing local Git configuration uses a personal email; final commit instructions use a GitHub noreply address. No identity configuration changed."
+      },
+      "remaining_requirements": [
+        "Student must verify code, interpretations and final text before submission.",
+        "Commit and push the reviewed files to make the new report accessible through the submitted repository link."
+      ],
+      "withheld_evidence_rights": "Original text redistribution unresolved; excluded from public report and repository."
+    },
+    "commit_and_push_performed": false
+  }
 }

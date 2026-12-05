@@ -48,5 +48,4 @@ report/pdf_check
 /results/**/transcript.txt
 /results/demo/
 /src/error_candidate_notes.json
-/report.pdf
 /report/

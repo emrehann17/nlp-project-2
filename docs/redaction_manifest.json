@@ -61,10 +61,35 @@
     "tests/test_human_evaluation.py",
     "data/dev_20.csv",
     "data/test_150.csv",
-    "report.pdf",
+    "original archive report.pdf (the separate public adaptation is released)",
     "report/manuscript.json",
     "report/metadata.json",
     "raw outputs, measurements, human comments, sentence evidence, demo transcripts, historical text snapshots"
   ],
-  "note": "The manifest lists copied-source hashes and distinct publication hashes. It is not a rights clearance."
+  "note": "The manifest lists copied-source hashes and distinct publication hashes. It is not a rights clearance.",
+  "historical_revision_note": "Existing entries retain the preceding release hashes and operations. Current changes are recorded in release_revisions and docs/public_release_manifest.json.",
+  "release_revisions": [
+    {
+      "revision": "submission-report-v1",
+      "original_report_sha256": "a5210317d4b0e39d26eeea3ec5667c2d59c94c13a7c657d7ef32400f30c9625b",
+      "public_report_sha256": "7e6fc4059c7b781ca4f7ff3677208a92fa5cd1b59fbc8ebc6a24df17b015691f",
+      "changes": [
+        "Publish a distinct four-page English PDF; retain all experimental methodology, recorded results, limitations and human decisions.",
+        "Replace five source/reference/output triples and other excerpt quotations with original analytical summaries; omit verbatim student comments and proper names from examples.",
+        "Retain five case IDs, temperatures, sentence metric scores, adequacy/fluency ratings and explanations; retain two non-confirmed decisions and 16 pending candidates.",
+        "Publish Emrehan Metin with explicit user approval, NLP Project II and Natural Language Processing; omit student ID, course code and instructor fields.",
+        "Remove draft labels; preserve AI-assistance disclosure and explicit student-verification requirement.",
+        "Remove automatic PDF creation timestamp; include only approved author name in PDF metadata; add six bibliography hyperlinks.",
+        "Remove only /report.pdf from .gitignore; keep /report/ and raw-data exclusions.",
+        "Update README report links and publication status; original report/manuscript/metadata and experimental records are unchanged."
+      ],
+      "current_publication_hashes": {
+        ".gitignore": "00ae1e33e322f48a397d42529473782a447f33f4ed4ea003ac121f0bb05d15a4",
+        "README.md": "a14dd07f7393326411fe1e2c8eb9ec570979a16c223eb949e8943c2187b84dbc",
+        "report.pdf": "7e6fc4059c7b781ca4f7ff3677208a92fa5cd1b59fbc8ebc6a24df17b015691f"
+      },
+      "rights_status": "No blanket redistribution rights established for OPUS-100 text; no source/reference/output quotations included in the public report. No new code license selected.",
+      "remaining_review": "Student verification of code, interpretation and final text remains required; no claim that it is complete."
+    }
+  ]
 }

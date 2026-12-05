@@ -4,10 +4,15 @@
 
 This project evaluates the effect of sampling temperature on a local LLM's
 English-to-Turkish translations. It uses Python and local Ollama, with no cloud
-inference API. This **publication candidate** contains inspected code, aggregate
-results and original numerical figures. It is not the complete research archive
-and has not been published. The full four-page technical report and evidence
-remain in the separate local archive for an instructor-approved submission route.
+inference API. This repository contains the source code, inspected aggregate
+results, original numerical figures, and the [four-page technical report](report.pdf)
+for **NLP Project II — Natural Language Processing**.
+The report preserves the recorded experiments and five human–metric disagreement
+explanations, with dataset excerpts replaced by analytical summaries. Full raw
+evidence remains in the separate research archive.
+
+The student must verify the code, interpretations, and final report before
+submission; this preparation does not claim that verification is complete.
 
 ## Research Questions
 
@@ -20,7 +25,7 @@ This is a controlled metric evaluation, not an attempt to establish the best mod
 ## Repository Structure
 
 ```text
-README.md, requirements.txt, .gitignore
+README.md, report.pdf, requirements.txt, .gitignore
 src/                    Experiment, scoring and analysis code
 tests/                  Reviewed synthetic and artifact-dependent test modules
 data/dataset_metadata.json  Pinned non-text dataset provenance; no selected CSVs
@@ -36,8 +41,10 @@ tools/                  Offline test selection and package hash verification
 
 See [publication manifest](docs/public_release_manifest.json) for the exact
 inventory and [redaction manifest](docs/redaction_manifest.json) for projections
-and print-only changes. A projection has its own SHA-256; it is not byte-identical
-to the original. Historical experiment hashes are not current-source hashes.
+and public-report adaptations. A projection has its own SHA-256; it is not
+byte-identical to the original. Historical experiment hashes are not current-source
+hashes. Release revision `submission-report-v1` records the preceding manifest hash
+and preserves superseded file entries as provenance and records the current PDF/README hashes.
 
 ## Installation
 
@@ -208,7 +215,10 @@ One student evaluated the seven examples; scores were visible. Selection was
 purposive, non-blind and small. Mean adequacy and fluency describe only those
 reviews, not corpus accuracy. [Aggregate summary](results/human/summary.json)
 omits individual judgments, source/reference/output text and original comments.
-All five confirmed cases and all seven original judgments remain in the private archive.
+The [technical report, Section 5](report.pdf#page=3), retains all five confirmed
+case IDs, temperatures, automatic scores, human ratings and analytical explanations.
+All seven original judgments and complete text-bearing records remain unchanged
+in the research archive; no additional human judgments were generated.
 
 ## Additional Defense Experiments
 
@@ -261,16 +271,24 @@ not a guarantee that every possible sensitive item has been found.
 ## Data Licensing and Redistribution
 
 OPUS-100 combines upstream sources; uniform redistribution rights have not been
-established. Selected CSVs, raw translations, sentence-level evidence, student
-comments, report.pdf and editable report text/identity metadata are withheld.
-No original archive files were deleted. The report is still a course requirement;
-the method of providing the full report/evidence to the instructor needs separate
-approval. Public GitHub release is not that approval.
+established; the [dataset card](https://huggingface.co/datasets/Helsinki-NLP/opus-100)
+still labels the license unknown. Selected CSVs, raw translations, text-bearing
+sentence evidence, original student comments, and the original report/manuscript
+remain withheld. The [public technical report](report.pdf) omits dataset quotations
+and verbatim output/comment text, while retaining scientific findings and all five
+confirmed human–metric disagreement explanations with their original numeric evidence.
+These summaries are editorial descriptions, not substitute translations or new ratings.
+The original archive and historical hashes are unchanged.
+
+The report publishes the author name with explicit approval. Student ID is omitted;
+course code and instructor placeholders are removed as requested. The PDF contains
+no unfinished identity fields or draft labels. Full-text evidence redistribution
+remains unresolved; this release does not grant permission to distribute it.
 
 The model's Apache License 2.0, dataset terms and code licensing are distinct.
 No new software license has been selected for the student. Review licensing and
-the final staged-file list before any publication; no commit, remote or push was
-created by this preparation.
+the final staged-file list before publication. This revision prepares the existing
+repository for submission and makes no commit or push.
 
 ## AI Assistance
 
